@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1920&q=80"
+            alt="Manzara" class="header-bg">
+        <h1>Todo App</h1>
+        <div id="header-controls">
+            <div id="add-todo">
+                <input type="text" id="todo-title" placeholder="Add new to do...">
+                <button onclick="addTodo()">Add</button>
+            </div>
+         
+        </div>
+        <div id="weather" class="weather-widget">
+            <div id="weather-icon">☀️</div>
+            <div id="weather-temp">15°C</div>
+            <div id="weather-city">Haarlem</div>
+        </div>
+    </header>
+
+    <div id="greeting" class="greeting-text"></div>
+
+    <!-- Todo list -->
+    <div id="todo-columns">
+    <div class="todo-column">
+        <h3>All</h3>
+        <ul id="all-todos"></ul>
+    </div>
+    <div class="todo-column">
+        <h3>Completed</h3>
+        <ul id="completed-todos"></ul>
+    </div>
+    <div class="todo-column">
+        <h3>In Progress</h3>
+        <ul id="notcompleted-todos"></ul>
+    </div>
+</div>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
